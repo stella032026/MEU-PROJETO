@@ -1,0 +1,49 @@
+body{
+    background-color: rgb(36, 102, 30);
+    font-family: arial;
+    text-align: center;
+    margin-top: 50px;
+}
+
+header{
+    color: green;
+
+}
+ nav{
+    color:rgb(127, 172, 59)
+ }
+
+ a{
+    color:gray
+ }
+
+ footer{
+    color: greenyellow;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: small;
+ }
+
+  h2{
+      color: rgb(17, 158, 71);
+      font-family: Chalkduster, fantasy;
+      font-size: 15;
+     
+   }
+   h3{
+      color: rgb(37, 143, 54);
+      font-family: Blippo, fantasy;
+      font-size: 13;
+   }
+
+ button{
+    background-color: rgb(6, 7, 5);
+    color: rgb(28, 129, 28);
+    padding: 10px 20px;
+    border:none;
+    cursor: pointer;
+
+ }
+
+ .card {
+    background-color: green;
+ }
